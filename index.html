@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <input id="button" type="submit" />
+
+    <p id="p1">აბზაცი1</p>
+    <p id="p2">აბზაცი2</p>
+    <p id="p3">აბზაცი3</p>
+
+    <div id="twoParagraphs">
+      <p class="firstp">პირველი აბზაცი</p>
+      <p>მეორე აბზაცი</p>
+    </div>
+
+    <p class="p">text1</p>
+    <p class="p">text2</p>
+
+    <input id="button_1" type="submit" />
+    <input id="button_2" type="submit" />
+    <input id="button_3" type="submit" />
+
+    <input id="button_12" type="submit" value="2 + 2" />
+    <input id="button_22" type="submit" value="3 * 3 " />
+    <input id="button_32" type="submit" value="4 / 4 " />
+
+    <p id="elem1">First Paragraph</p>
+    <p id="elem2">Second Paragraph</p>
+    <p id="elem3">Third Paragraph</p>
+
+    <input
+      id="buttonn"
+      onclick="myFunc1()"
+      ondblclick="myFunc2()"
+      type="submit"
+      value="სუპერ ღილაკი"
+    />
+
+    <p id="myText" onclick="counting()">Some text</p>
+
+    <input id="buttoon" type="submit" value="სუპერ ღილაკი" />
+
+    <input id="button20" type="submit" />
+
+    <input id="button210" type="submit" value="სუპერ ღილაკი" />
+
+    <input id="button211" type="submit" value="სუპერ ღილაკი" />
+
+    <input id="btnsame" type="submit" value="სუპერ ღილაკი" />
+
+    <p id="sometext">sometext</p>
+
+    <script>
+        //1
+        let myButton = document.querySelector("#button");
+        console.log(myButton);
+        //2
+        let first = document.querySelector("#p1");
+        let second = document.querySelector("#p2");
+        let third = document.querySelector("#p3");
+        console.log(first);
+        console.log(second);
+        console.log(third);
+        //3
+        let p = document.querySelector(".firstp");
+        console.log(p);
+        //4
+        let something = document.querySelector(".p");
+        console.log(something);
+        //5
+        document
+          .getElementById("button_1")
+          .addEventListener("click", function () {
+            console.log("you have clicked button n1");
+          });
+        document
+          .getElementById("button_2")
+          .addEventListener("click", function () {
+            console.log("you have clicked button n2");
+          });
+        document
+          .getElementById("button_3")
+          .addEventListener("click", function () {
+            console.log("you have clicked button n3");
+          });
+        //6
+        document
+          .getElementById("button_12")
+          .addEventListener("click", function sum() {
+            console.log(2 + 2);
+          });
+        document
+          .getElementById("button_22")
+          .addEventListener("click", function multiplication() {
+            console.log(3 * 3);
+          });
+        document
+          .getElementById("button_32")
+          .addEventListener("click", function divide() {
+            console.log(4 / 4);
+          });
+        //7
+        document
+          .getElementById("elem1")
+          .addEventListener("click", function myFunc() {
+            console.log("საინტერესო შეტყობინება");
+          });
+        document
+          .getElementById("elem2")
+          .addEventListener("click", function myFunc() {
+            console.log("საინტერესო შეტყობინება");
+          });
+        document
+          .getElementById("elem3")
+          .addEventListener("click", function myFunc() {
+            console.log("საინტერესო შეტყობინება");
+          });
+        //8
+        function myFunc1() {
+          alert("საინტერესო შეტყობინება");
+        }
+        function myFunc2() {
+          document
+            .getElementById("buttonn")
+            .addEventListener("dblclick", function () {
+              console.log("moxda superze dawera");
+            });
+        }
+        //9
+        document.getElementById("myText").addEventListener("click", function () {
+          function counting() {
+            for (let clickCount = 0; clickCount < 3; clickCount++);
+            if ((clickCount = 1)) {
+              function myFunc_1() {
+                alert("შეტყობინება1");
+              }
+            } else if ((clickCount = 2)) {
+              function myFunc_2() {
+                alert("შეტყობინება2");
+              }
+            } else if ((clickCount = 3)) {
+              function myFunc_3() {
+                alert("შეტყობინება3");
+              }
+            }
+          }
+          counting(0);
+        });
+      document
+        .getElementById("button20")
+        .addEventListener("dblclick", function () {
+          console.log("სუპერ ღილაკზე მოხდა ორმაგი დაკლიკება");
+        });
+
+      //11
+      document
+        .getElementById("button210")
+        .addEventListener("mouseover", function () {
+          console.log("სუპერ ღილაკზე მოხდა მაუსის გადატარება");
+        });
+
+      //12
+      document
+        .getElementById("button211")
+        .addEventListener("drop", function () {
+          console.log("სუპერ ღილაკზე მოხდა მაუსის გადატარება");
+        });
+
+      //13
+
+      //14
+      document
+        .getElementById("btnsame")
+        .addEventListener("mouseover", function () {
+          console.log("სუპერ ღილაკზე მოხდა მაუსის გადატარება");
+        });
+      document.getElementById("btnsame").addEventListener("drop", function () {
+        console.log("სუპერ ღილაკზე მოხდა მაუსის გადატარება");
+      });
+
+      function turning() {
+        const myEl = document.querySelector("#sometext");
+        myEl.textContent("new text");
+      }
+
+      //15 ?
+    </script>
+  </body>
+</html>
